@@ -25,7 +25,7 @@ classifiers = [
   "Programming Language :: Python :: 3 :: Only",
 ]
 dependencies = [
-  "cryptography>=42.0",
+  "cryptography>=48.0.1",
   "jcs>=0.2.1",
   "base58>=2.1",
   "bolt11>=2.1.0",
